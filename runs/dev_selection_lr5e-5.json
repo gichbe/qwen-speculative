@@ -1,0 +1,77 @@
+{
+  "completions": "data/completions_dev.jsonl",
+  "rows": 150,
+  "max_new_tokens": 128,
+  "draft_target_step_cost_ratio": 0.6022742149130703,
+  "drafts": {
+    "original": {
+      "spec": "original",
+      "inconsistent_prompts": 0,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 150,
+          "tokens_per_round": 2.999807581296902,
+          "tokens_per_round_ci95": [
+            2.9276442654407613,
+            3.0813981255461753
+          ],
+          "acceptance_lower_bound": 0.5120417316692668,
+          "position_match_rate": 0.758050032071841,
+          "estimated_speedup": 0.8799420212433842
+        }
+      }
+    },
+    "epoch1": {
+      "spec": "runs/distilled_greedy_lr5e-5/epoch1",
+      "inconsistent_prompts": 0,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 150,
+          "tokens_per_round": 3.0556644453155624,
+          "tokens_per_round_ci95": [
+            2.9815808410867137,
+            3.1385911569582516
+          ],
+          "acceptance_lower_bound": 0.5264438595620003,
+          "position_match_rate": 0.764143681847338,
+          "estimated_speedup": 0.8963266727561481
+        }
+      }
+    },
+    "epoch2": {
+      "spec": "runs/distilled_greedy_lr5e-5/epoch2",
+      "inconsistent_prompts": 0,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 150,
+          "tokens_per_round": 3.0544670846394983,
+          "tokens_per_round_ci95": [
+            2.9785715981207095,
+            3.137140210506219
+          ],
+          "acceptance_lower_bound": 0.5259343822901673,
+          "position_match_rate": 0.7645285439384221,
+          "estimated_speedup": 0.8959754475708989
+        }
+      }
+    }
+  },
+  "tokens_per_round_differences_ci95": {
+    "epoch1 - original": {
+      "4": [
+        0.029412736192185575,
+        0.08326176453452226
+      ]
+    },
+    "epoch2 - original": {
+      "4": [
+        0.024849951266456262,
+        0.08380765861003672
+      ]
+    }
+  },
+  "note": "tokens_per_round and accepted counts are exact for greedy verification; acceptance is a lower bound (proposed is an upper bound); estimated_speedup = tokens_per_round / (1 + k * draft/target step-time ratio), ignoring verification overhead."
+}

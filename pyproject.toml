@@ -1,0 +1,14 @@
+[project]
+name = "specdec"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["torch>=2.2,<3", "transformers>=4.40,<5", "peft>=0.11", "datasets>=2.18", "numpy"]
+
+[project.scripts]
+specdec = "specdec.cli:main"
+
+[tool.setuptools]
+packages = ["specdec"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

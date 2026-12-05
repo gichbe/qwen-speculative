@@ -1,0 +1,165 @@
+{
+  "completions": "data/completions_eval.jsonl",
+  "rows": 300,
+  "max_new_tokens": 128,
+  "draft_target_step_cost_ratio": 0.5900677685632154,
+  "drafts": {
+    "original": {
+      "spec": "original",
+      "inconsistent_prompts": 0,
+      "by_k": {
+        "2": {
+          "k": 2,
+          "prompts": 300,
+          "tokens_per_round": 2.312772585669782,
+          "tokens_per_round_ci95": [
+            2.2901044860218684,
+            2.3345657671740887
+          ],
+          "acceptance_lower_bound": 0.6664840540011739,
+          "position_match_rate": 0.7653219288793104,
+          "estimated_speedup": 1.0608389002814824
+        },
+        "4": {
+          "k": 4,
+          "prompts": 300,
+          "tokens_per_round": 3.0494968165947833,
+          "tokens_per_round_ci95": [
+            2.9977138643341608,
+            3.1005833841967383
+          ],
+          "acceptance_lower_bound": 0.524303389478062,
+          "position_match_rate": 0.7653219288793104,
+          "estimated_speedup": 0.9075151228008659
+        },
+        "6": {
+          "k": 6,
+          "prompts": 300,
+          "tokens_per_round": 3.469969619069876,
+          "tokens_per_round_ci95": [
+            3.3935550461668478,
+            3.5470322844260247
+          ],
+          "acceptance_lower_bound": 0.4240025395313771,
+          "position_match_rate": 0.7653219288793104,
+          "estimated_speedup": 0.76424204175312
+        }
+      }
+    },
+    "legacy": {
+      "spec": "~/Downloads/qwen_draft_distilled",
+      "inconsistent_prompts": 0,
+      "by_k": {
+        "2": {
+          "k": 2,
+          "prompts": 300,
+          "tokens_per_round": 2.176168840685915,
+          "tokens_per_round_ci95": [
+            2.1504201142539667,
+            2.201619663591823
+          ],
+          "acceptance_lower_bound": 0.5974375023010935,
+          "position_match_rate": 0.7141702586206896,
+          "estimated_speedup": 0.998180527598874
+        },
+        "4": {
+          "k": 4,
+          "prompts": 300,
+          "tokens_per_round": 2.7481029057930777,
+          "tokens_per_round_ci95": [
+            2.697891844148121,
+            2.800019865915526
+          ],
+          "acceptance_lower_bound": 0.447912026073296,
+          "position_match_rate": 0.7141702586206896,
+          "estimated_speedup": 0.8178217902863993
+        },
+        "6": {
+          "k": 6,
+          "prompts": 300,
+          "tokens_per_round": 3.034539137543429,
+          "tokens_per_round_ci95": [
+            2.964444534091065,
+            3.1089464941208456
+          ],
+          "acceptance_lower_bound": 0.3501199457636547,
+          "position_match_rate": 0.7141702586206896,
+          "estimated_speedup": 0.6683408331619867
+        }
+      }
+    },
+    "distilled": {
+      "spec": "runs/distilled_8k_kd_lr5e-5/epoch1",
+      "inconsistent_prompts": 0,
+      "by_k": {
+        "2": {
+          "k": 2,
+          "prompts": 300,
+          "tokens_per_round": 2.3406636714747378,
+          "tokens_per_round_ci95": [
+            2.317563683369136,
+            2.3628413270191366
+          ],
+          "acceptance_lower_bound": 0.6811393257536743,
+          "position_match_rate": 0.7760641163793104,
+          "estimated_speedup": 1.0736321809422427
+        },
+        "4": {
+          "k": 4,
+          "prompts": 300,
+          "tokens_per_round": 3.1098544350193738,
+          "tokens_per_round_ci95": [
+            3.056280083362241,
+            3.162128403627667
+          ],
+          "acceptance_lower_bound": 0.5399316139634744,
+          "position_match_rate": 0.7760641163793104,
+          "estimated_speedup": 0.9254772505848604
+        },
+        "6": {
+          "k": 6,
+          "prompts": 300,
+          "tokens_per_round": 3.5649459783913566,
+          "tokens_per_round_ci95": [
+            3.48627280063755,
+            3.647657391668695
+          ],
+          "acceptance_lower_bound": 0.44034640855832907,
+          "position_match_rate": 0.7760641163793104,
+          "estimated_speedup": 0.7851600712272752
+        }
+      }
+    }
+  },
+  "tokens_per_round_differences_ci95": {
+    "legacy - original": {
+      "2": [
+        -0.1506673588317407,
+        -0.12173929406662021
+      ],
+      "4": [
+        -0.3279407757409176,
+        -0.27232561486102874
+      ],
+      "6": [
+        -0.47546595717574897,
+        -0.39375040399144506
+      ]
+    },
+    "distilled - original": {
+      "2": [
+        0.01812167847368732,
+        0.038613395881754366
+      ],
+      "4": [
+        0.040423665931764996,
+        0.08121850097055597
+      ],
+      "6": [
+        0.06450466271814263,
+        0.12722729818967912
+      ]
+    }
+  },
+  "note": "tokens_per_round and accepted counts are exact for greedy verification; acceptance is a lower bound (proposed is an upper bound); estimated_speedup = tokens_per_round / (1 + k * draft/target step-time ratio), ignoring verification overhead."
+}

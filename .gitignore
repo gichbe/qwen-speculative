@@ -1,0 +1,14 @@
+.venv*/
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.DS_Store
+data/
+runs/*
+!runs/*.json
+!runs/*.sh
+!runs/*/
+runs/*/*
+!runs/*/train_report.json
+runs/merged_distilled_0.5b/
+runs/*.failed/

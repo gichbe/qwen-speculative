@@ -1,0 +1,89 @@
+{
+  "prompts": 40,
+  "max_new_tokens": 128,
+  "mlx_device": "Device(gpu, 0)",
+  "targets": {
+    "Qwen/Qwen2.5-1.5B-Instruct": {
+      "greedy_seconds": 63.264306086988654,
+      "greedy_tokens": 3329,
+      "greedy_tok_per_s": 52.62050919238113,
+      "drafts": {
+        "original": {
+          "k2": {
+            "speedup_vs_greedy": 0.6767341503851374,
+            "identical": 20,
+            "draft_token_share": 0.5746470411534995
+          },
+          "k3": {
+            "speedup_vs_greedy": 0.7322872652282112,
+            "identical": 20,
+            "draft_token_share": 0.6410333433463502
+          },
+          "k4": {
+            "speedup_vs_greedy": 0.7511432575084157,
+            "identical": 20,
+            "draft_token_share": 0.6752778612195854
+          }
+        },
+        "distilled": {
+          "k2": {
+            "speedup_vs_greedy": 0.6846623747285593,
+            "identical": 20,
+            "draft_token_share": 0.5818564133373385
+          },
+          "k3": {
+            "speedup_vs_greedy": 0.7484268127740896,
+            "identical": 20,
+            "draft_token_share": 0.6476419345148693
+          },
+          "k4": {
+            "speedup_vs_greedy": 0.7774406462392597,
+            "identical": 20,
+            "draft_token_share": 0.6866927005106639
+          }
+        }
+      }
+    },
+    "mlx-community/Qwen2.5-7B-Instruct-4bit": {
+      "greedy_seconds": 115.52118832909036,
+      "greedy_tokens": 4544,
+      "greedy_tok_per_s": 39.33477542713034,
+      "drafts": {
+        "original": {
+          "k2": {
+            "speedup_vs_greedy": 0.8559128373028642,
+            "identical": 36,
+            "draft_token_share": 0.5316901408450704
+          },
+          "k3": {
+            "speedup_vs_greedy": 0.863990736042225,
+            "identical": 36,
+            "draft_token_share": 0.5845070422535211
+          },
+          "k4": {
+            "speedup_vs_greedy": 0.8651601027905458,
+            "identical": 37,
+            "draft_token_share": 0.6197183098591549
+          }
+        },
+        "distilled": {
+          "k2": {
+            "speedup_vs_greedy": 0.8573392025114935,
+            "identical": 36,
+            "draft_token_share": 0.5338908450704225
+          },
+          "k3": {
+            "speedup_vs_greedy": 0.9035625836599398,
+            "identical": 36,
+            "draft_token_share": 0.5893485915492958
+          },
+          "k4": {
+            "speedup_vs_greedy": 0.8999652732849701,
+            "identical": 38,
+            "draft_token_share": 0.623899647887324
+          }
+        }
+      }
+    }
+  }
+}

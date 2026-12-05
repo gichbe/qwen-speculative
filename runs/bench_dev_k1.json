@@ -1,0 +1,22 @@
+{
+  "prompts": 40,
+  "k": 1,
+  "max_new_tokens": 128,
+  "device": "mps",
+  "greedy_tokens": 3488,
+  "greedy_seconds": 156.14085091798916,
+  "drafts": {
+    "original": {
+      "seconds": 232.53025941504166,
+      "identical_outputs": 40,
+      "speedup_vs_greedy": 0.6714861597401585,
+      "tokens_per_round": 1.7431284357821089
+    },
+    "distilled": {
+      "seconds": 237.06085304298904,
+      "identical_outputs": 40,
+      "speedup_vs_greedy": 0.6586530374531062,
+      "tokens_per_round": 1.7580645161290323
+    }
+  }
+}

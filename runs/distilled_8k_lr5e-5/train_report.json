@@ -1,0 +1,27 @@
+{
+  "base": "Qwen/Qwen2.5-0.5B-Instruct",
+  "data": "data/completions_train_8k.jsonl",
+  "rows": 7999,
+  "epochs": 2,
+  "batch_size": 8,
+  "lr": 5e-05,
+  "rank": 16,
+  "grad_accum": 2,
+  "seed": 42,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.701786051299423
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.6201091820748897
+    }
+  ],
+  "skipped_steps": [
+    1223
+  ],
+  "versions": {
+    "torch": "2.5.1"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "completions": "data/completions_dev.jsonl",
+  "rows": 150,
+  "max_new_tokens": 128,
+  "draft_target_step_cost_ratio": 0.588937662607914,
+  "drafts": {
+    "original": {
+      "spec": "original",
+      "inconsistent_prompts": 0,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 150,
+          "tokens_per_round": 2.999807581296902,
+          "tokens_per_round_ci95": [
+            2.9276442654407613,
+            3.0813981255461753
+          ],
+          "acceptance_lower_bound": 0.5120417316692668,
+          "position_match_rate": 0.758050032071841,
+          "estimated_speedup": 0.8939304178965238
+        }
+      }
+    }
+  },
+  "tokens_per_round_differences_ci95": {},
+  "note": "tokens_per_round and accepted counts are exact for greedy verification; acceptance is a lower bound (proposed is an upper bound); estimated_speedup = tokens_per_round / (1 + k * draft/target step-time ratio), ignoring verification overhead."
+}

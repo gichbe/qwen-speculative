@@ -1,0 +1,101 @@
+{
+  "completions": "data/completions_dev.jsonl",
+  "rows": 150,
+  "max_new_tokens": 128,
+  "draft_target_step_cost_ratio": 0.8162108804350066,
+  "drafts": {
+    "original": {
+      "spec": "original",
+      "inconsistent_prompts": 142,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 137,
+          "tokens_per_round": 2.767816091954023,
+          "tokens_per_round_ci95": [
+            2.5768141437122507,
+            2.9530283925451366
+          ],
+          "acceptance_lower_bound": 0.5490070467648943,
+          "position_match_rate": 0.8039867109634552,
+          "estimated_speedup": 0.6489842072388095
+        }
+      }
+    },
+    "epoch1": {
+      "spec": "runs/distilled/epoch1",
+      "inconsistent_prompts": 142,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 137,
+          "tokens_per_round": 2.8130841121495327,
+          "tokens_per_round_ci95": [
+            2.6082004555808656,
+            3.019803619434791
+          ],
+          "acceptance_lower_bound": 0.5838881491344874,
+          "position_match_rate": 0.8289036544850499,
+          "estimated_speedup": 0.6595984349272946
+        }
+      }
+    },
+    "epoch2": {
+      "spec": "runs/distilled/epoch2",
+      "inconsistent_prompts": 142,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 137,
+          "tokens_per_round": 2.8598574821852734,
+          "tokens_per_round_ci95": [
+            2.6413788589998197,
+            3.07145008605852
+          ],
+          "acceptance_lower_bound": 0.5888665325285044,
+          "position_match_rate": 0.829734219269103,
+          "estimated_speedup": 0.6705656298073209
+        }
+      }
+    },
+    "epoch3": {
+      "spec": "runs/distilled/epoch3",
+      "inconsistent_prompts": 142,
+      "by_k": {
+        "4": {
+          "k": 4,
+          "prompts": 137,
+          "tokens_per_round": 2.929440389294404,
+          "tokens_per_round_ci95": [
+            2.7123260594560406,
+            3.1385546287433335
+          ],
+          "acceptance_lower_bound": 0.6052090472926662,
+          "position_match_rate": 0.8380398671096345,
+          "estimated_speedup": 0.6868810952527545
+        }
+      }
+    }
+  },
+  "tokens_per_round_differences_ci95": {
+    "epoch1 - original": {
+      "4": [
+        -0.04286636485334461,
+        0.13327592907962577
+      ]
+    },
+    "epoch2 - original": {
+      "4": [
+        -0.014608859833758193,
+        0.20563505047173405
+      ]
+    },
+    "epoch3 - original": {
+      "4": [
+        0.04966387052193394,
+        0.2707824193450045
+      ]
+    }
+  },
+  "note": "tokens_per_round and accepted counts are exact for greedy verification; acceptance is a lower bound (proposed is an upper bound); estimated_speedup = tokens_per_round / (1 + k * draft/target step-time ratio), ignoring verification overhead."
+}
